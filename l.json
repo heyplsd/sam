@@ -1,4 +1,4 @@
 {
   "show_popup": true,
-  "message": "Hello from server"
+  "url": "https://example.com"
 }
